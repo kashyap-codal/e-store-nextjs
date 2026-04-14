@@ -1,0 +1,50 @@
+{
+  "home": {
+    "welcome": "स्वागत है"
+  },
+  "pages": {
+    "login": {
+      "heading": "अपने खाते में लॉगिन करें",
+      "subheading": "नीचे दिए गए फॉर्म को भरकर अपने खाते में लॉगिन करें।",
+      "fields": {
+        "email": {
+          "label": "ईमेल",
+          "placeholder": "example@gmail.com"
+        },
+        "password": {
+          "label": "पासवर्ड",
+          "placeholder": "********"
+        }
+      },
+      "login_button": "लॉगिन",
+      "dont_have_an_account": "खाता नहीं है?",
+      "forgot_password": "पासवर्ड भूल गए?",
+      "signup": "साइन अप करें"
+    },
+    "signup": {
+      "heading": "खाता बनाएँ",
+      "subheading": "नीचे दिए गए फॉर्म को भरकर नया खाता बनाएं।",
+      "fields": {
+        "name": {
+          "label": "नाम",
+          "placeholder": "नाम"
+        },
+        "email": {
+          "label": "ईमेल",
+          "placeholder": "example@gmail.com"
+        },
+        "password": {
+          "label": "पासवर्ड",
+          "placeholder": "********"
+        },
+        "confirmPassword": {
+          "label": "पासवर्ड की पुष्टि करें",
+          "placeholder": "********"
+        }
+      },
+      "signup_button": "खाता बनाएँ",
+      "already_have_account": "क्या आपका खाता है?",
+      "login": "लॉगिन"
+    }
+  }
+}
